@@ -1,0 +1,39 @@
+# env
+.env
+.env.*
+!.env.example
+
+# python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# node
+node_modules/
+.next/
+out/
+
+# terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+*.tfplan
+
+!infra/prod/ci.tfvars
+
+# os/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# misc build artifacts
+dist/
+build/
+coverage/

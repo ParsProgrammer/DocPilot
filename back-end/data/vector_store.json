@@ -1,0 +1,32 @@
+[
+  {
+    "chunk_id": "4bc1c3fa-6bb3-4249-9655-aa18e80d6e61",
+    "source": "rag_notes.txt",
+    "text": "RAG retrieves relevant chunks before answering. ReAct means reason, act, observe."
+  },
+  {
+    "chunk_id": "3ce2e3a2-d54d-45ea-af79-92305f4564f1",
+    "source": "rag_notes.txt",
+    "text": "RAG retrieves relevant chunks before answering. ReAct means reason, act, observe."
+  },
+  {
+    "chunk_id": "93846547-e8f0-4bdc-beca-d0ee62510946",
+    "source": "context_management.txt",
+    "text": "Context management is the process of selecting, ordering, and formatting the information that goes into the model prompt. It prevents prompt bloat and improves answer quality."
+  },
+  {
+    "chunk_id": "05c6b5b3-316d-4dcf-84ad-509fe8d3cdb6",
+    "source": "function_calling.txt",
+    "text": "Function calling lets an LLM request structured tool execution. The model decides which tool to call, but the backend validates and executes the tool safely."
+  },
+  {
+    "chunk_id": "d4d6b28e-6664-475a-9917-a105928bed11",
+    "source": "memory_systems.txt",
+    "text": "Memory in LLM applications stores durable facts, user preferences, or historical interactions outside the model. Memory should be selective and not store every message."
+  },
+  {
+    "chunk_id": "b6176b29-e579-474a-9acc-0f057e2ccea6",
+    "source": "prompt_injection.txt",
+    "text": "Prompt injection is an attack where malicious input tries to override system instructions or manipulate tool use. Defenses include input isolation, tool permissions, output validation, and least-privilege design."
+  }
+]
